@@ -23,7 +23,7 @@ Notable:
 * Trumba
 * Trumba RSS
 
-## Existing uw-2014 Widgets available in new theme
+## Existing uw-2014 widgets available in new theme
 
 * UW Campus Map
 * UW Image Card
