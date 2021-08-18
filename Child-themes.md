@@ -1,1 +1,1 @@
-We have made it easy to get started with a child theme for the UW WordPress Theme using our [starter child theme and instructions](https://github.com/uweb/uw_wp_theme_child/).
+We made it easy to get started with a child theme for the UW WordPress Theme using our [starter child theme and instructions](https://github.com/uweb/uw_wp_theme_child/).
