@@ -14,6 +14,7 @@ Notable:
 ## Existing uw-2014 shortcodes available in new theme
 
 * Blogroll
+* Button
 * Custom Link
 * Custom Menu
 * Grid
