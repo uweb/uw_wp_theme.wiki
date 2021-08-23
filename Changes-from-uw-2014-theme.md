@@ -13,6 +13,7 @@ Notable:
 
 ## Existing uw-2014 shortcodes available in new theme
 
+* Accordion
 * Blogroll
 * Button
 * Custom Link
