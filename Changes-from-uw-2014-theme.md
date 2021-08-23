@@ -22,6 +22,7 @@ Notable:
 * Intro
 * Subpage list
 * Tagboard
+* Tile box
 * Trumba
 * Trumba RSS
 
