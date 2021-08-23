@@ -1,5 +1,9 @@
 If you are a developer on this project, this information is for you!
 
+## UW WordPress Theme was built using WP Rig
+
+This theme was built using [WP Rig](https://wprig.io/) ([GitHub](https://github.com/wprig/wprig/)) 1.0.4.
+
 ## Requirements
 The UW WordPress Theme theme requires the following dependencies. Full installation instructions are provided at their respective websites.
 
