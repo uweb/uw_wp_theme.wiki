@@ -34,3 +34,7 @@ Our goal for the theme is continuous improvement. We plan to push out at least o
 [Development Roadmap](https://github.com/uweb/uw_wp_theme/projects/1)
 
 [Backlog](https://github.com/uweb/uw_wp_theme/projects/2)
+
+## Known issues
+
+* In < WP 5.0, nested shortcodes with background images in the inner shortcode do not work as expected. The default background image shows but specified background images do not (HTML images work fine). They work as expected in WP 5.4+. (Note the minimum WP version for the theme listed above.)
