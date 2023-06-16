@@ -49,6 +49,66 @@ To take full advantage of the features in this theme, your code editor needs sup
 - [ESLint](https://eslint.org/docs/user-guide/integrations)
 - [PHP CodeSniffer (phpCS)](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards/wiki)
 
+### Getting phpCS to work
+
+Setting up phpCS is tricky and can be frustrating. Here are the steps that work for us. Note, these steps work on a Mac. If you are on a PC, you may need to tweak.
+
+1. Use Composer to install phpcs globally. If composer is not installed, use [Homebrew](https://brew.sh/) to install it first (Note: if you already installed the theme, you should have Composer).
+```
+composer global require "squizlabs/php_codesniffer=*"
+```
+2. In your VS Code project directory, run: 
+```
+composer require --dev squizlabs/php_codesniffer
+```
+3. Test to make sure it works:
+```
+phpcs --version
+```
+If you get an error, in `/usr/local/bin` make a symlink to `/Users/<username>/.composer/vendor/bin/phpcs`
+```
+ln -s ~/.composer/vendor/bin/phpcs /usr/local/bin/phpcs
+```
+(You may need to use `sudo` with this command)
+
+4. Check for the WordPress coding standards installed in `/Users/<username>/.composer/vendor/wp-coding-standards/wpcs` before installing. If you do not have them in `.composer`, follow these steps to install the WordPress Standards files. Clone the WordPress standards repo into a `wpcs` directory in your home directory and add it to the config for phpcs
+```
+cd ~
+git clone https://github.com/WordPress/WordPress-Coding-Standards.git wpcs
+phpcs --config-set installed_paths /Users/<username>/wpcs
+```
+
+5. Test with `phpcs -i` to see if the WordPress standards were added. You should see something like this:
+
+```
+The installed coding standards are PEAR, Zend, PSR2, MySource, Squiz, PSR1, PSR12, WordPress, WordPress-Extra, WordPress-Docs and WordPress-Core
+```
+
+6. Install the [VS Code phpcs extension](https://marketplace.visualstudio.com/items?itemName=shevaua.phpcs)
+7. In the VS Code settings for phpcs, set the following:
+
+> **Phpcs: Composer JSON Path:** composer.json
+> 
+> **Phpcs: Enable:** check the box for "Control whether phpcs is enabled for PHP files or not"
+> 
+> **Phpcs: Error Severity:** 5
+> 
+> **Phpcs: Executable path:** /Users/**_username_**/.composer/vendor/squizlabs/php_codesniffer/bin/phpcs
+> 
+> **Phpcs: Show Sources:** check box for "Show sniff source codes in diagnostic messages"
+> 
+> **Phpcs: Standard:** _You need to edit this in settings.json_
+
+settings.json:
+``` 
+"phpcs.enable": true,
+"phpcs.standard": "WordPress",
+"phpcs.executablePath": "/Users/<username>/.composer/vendor/squizlabs/php_codesniffer/bin/phpcs",
+"phpcs.showSources": true
+```
+
+_**Note**: you may have other configuration in settings.json but you'll need to set these for phpcs to work._
+
 ## Working with the UW WordPress Theme theme
 *Please note some of this section has been copied from the WP Rig README.*
 
