@@ -51,7 +51,7 @@ To take full advantage of the features in this theme, your code editor needs sup
 
 ### Getting phpCS to work
 
-Setting up phpCS is tricky and can be frustrating. Here are the steps that work for us. Note, these steps work on a Mac. If you are on a PC, you may need to tweak.
+Setting up phpCS is tricky and can be frustrating. Here are the steps that work for us. Please note these steps are for a Mac user. If you are on a PC, you may need to adjust.
 
 1. Use Composer to install phpcs globally. If composer is not installed, use [Homebrew](https://brew.sh/) to install it first (Note: if you already installed the theme, you should have Composer).
 ```
