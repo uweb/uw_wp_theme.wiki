@@ -42,3 +42,5 @@ Our goal for the theme is continuous improvement. We plan to push out at least o
 * In < WP 5.0, nested shortcodes with background images in the inner shortcode do not work as expected. The default background image shows but specified background images do not (HTML images work fine). They work as expected in WP 5.4+. (Note the minimum WP version for the theme listed above.)
 
 * Shortcodes cannot be nested inside Card shortcodes. We don't anticipate enabling this behavior.
+
+* Extra spaces following the opening shortcode name can cause unexpected behavior. 
