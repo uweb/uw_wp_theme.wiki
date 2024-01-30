@@ -10,6 +10,7 @@ The UW WordPress Theme theme requires the following dependencies. Full installat
 - [PHP](http://php.net/) 7.2**
 - [npm](https://www.npmjs.com/)
 - [Composer](https://getcomposer.org/) (**installed globally**)
+- Node v14
 
 **If you are on a Mac, you may also need PHP installed locally on your machine (not just in Local), to work with `phpcs`. The PHP version you have installed on your machine should match the version you are using in Local (_and_ what is on CMS). Not sure how to install PHP? [Install PHP on MacOS Monterey](https://wpbeaches.com/updating-to-php-versions-7-4-and-8-on-macos-12-monterey/). (Is this a potential issue for Windows, too?)
 
