@@ -11,7 +11,7 @@ New features include:
 * Component-based development
 * Modern Sass and CSS, layouts using grid and flexbox, autoprefixing
 * Modern JavaScript
-* Starter child theme
+* [Starter child theme](https://github.com/uweb/uw_wp_theme_child)
 
 ## Requirements & Recommendations
 
