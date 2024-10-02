@@ -31,11 +31,7 @@ Want to receive notifications in WordPress when there is a new version of the th
 
 ## Future development and release cycle
 
-Our goal for the theme is continuous improvement. We plan to push out at least one release per quarter. You can follow along with our progress and see what is coming up on our to do lists with the Roadmap and Backlog links below.
-
-[Development Roadmap](https://github.com/uweb/uw_wp_theme/projects/1)
-
-[Backlog](https://github.com/uweb/uw_wp_theme/projects/2)
+Our goal for the theme is continuous improvement. We plan to push out at least one release per quarter.
 
 ## Known issues
 
