@@ -15,7 +15,7 @@ New features include:
 
 ## Requirements & Recommendations
 
-The theme has been tested on many WordPress versions, back to 4.9.x.
+The theme has been tested on many WordPress versions, back to 6.0.
 
 Minimum WordPress: 6.0
 
