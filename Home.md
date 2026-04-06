@@ -17,9 +17,11 @@ New features include:
 
 The theme has been tested on many WordPress versions, back to 4.9.x.
 
-Minimum WordPress: 5.4
+Minimum WordPress: 6.0
 
-Minimum PHP: 7.2
+Minimum PHP: 7.4
+
+Recommended PHP: 8.2
 
 If you are using WordPress 5+, please use the [Classic Editor plugin](https://wordpress.org/plugins/classic-editor/) for best results.
 
